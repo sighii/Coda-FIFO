@@ -13,6 +13,7 @@ public class Scatola {
         queue.add(n);
     }
 
+
     synchronized public int removeBox(){
         return queue.remove();
     }

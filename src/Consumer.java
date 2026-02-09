@@ -17,7 +17,6 @@ public class Consumer extends Thread{
             }
 
             System.out.println(scatola.removeBox());
-
             scatola.semaforoP.release();
         }
     }

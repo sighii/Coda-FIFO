@@ -3,7 +3,6 @@ import java.util.concurrent.Semaphore;
 
 public class Producer extends Thread{
 
-
     Scatola scatola = new Scatola();
     Random random = new Random();
 
